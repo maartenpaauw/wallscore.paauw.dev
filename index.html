@@ -57,7 +57,11 @@
    "name": "Wallscore",
    "url": "https://wallscore.paauw.dev/",
    "description": "Wallscore keeps the score of the board game Azul on iPhone and iPad. Players tap where their tiles land and see each other’s walls and points.",
-   "applicationCategory": "UtilitiesApplication",
+   "applicationCategory": "GameApplication",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Paauw.dev"
+   },
    "operatingSystem": "iOS 18, iPadOS 18",
    "inLanguage": [
     "en",
@@ -91,7 +95,7 @@
     <div class="pitch">
       <h1>You play,<br>the app counts</h1>
       <p class="lead">Wallscore keeps the score of the tile game on your table. Tap where your tile lands.</p>
-      <p class="badge">Coming to the App Store</p>
+      <span class="store">Coming to the App Store</span>
       <div class="tray" role="group" aria-label="Grab a tile">
         <p aria-hidden="true">Grab a tile</p>
         <div class="loose"></div>
@@ -115,11 +119,22 @@
   </div>
 </section>
 
+<section class="steps">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol>
+      <li><div class="scene" aria-hidden="true"><p class="code"><span>K</span><span>7</span><span>R</span><span>M</span></p></div><h3>Share the code</h3><p>One player starts a game. The others join with four characters.</p></li>
+      <li><div class="scene" aria-hidden="true"><div class="mini-wall" data-tiles="0,1 0,2 1,1 1,2 2,2 1,3" data-fresh="1,3"></div></div><h3>Tap your tiles</h3><p>You play with the real tiles. After each round, tap where yours landed.</p></li>
+      <li><div class="scene" aria-hidden="true"><div class="ranking"><p>Noor<b>38</b></p><p>Sam<b>31</b></p><p>Lou<b>27</b></p></div></div><h3>See who is ahead</h3><p>Confirm the round and everybody has the new score.</p></li>
+    </ol>
+  </div>
+</section>
+
 <section class="together">
   <div class="wrap">
     <div class="copy">
       <h2>One table, all&nbsp;your phones</h2>
-      <p>Share the code and everybody sees each other’s wall and points right away. It goes straight from phone to phone, so you can play without internet.</p>
+      <p>Everybody sees each other’s wall and points right away. It goes straight from phone to phone, so you can play without internet.</p>
       <p>Only one phone? Pass it around.</p>
     </div>
     <div class="table" role="img" aria-label="Four phones around a table. Every phone shows the wall and the points of its player.">
@@ -144,6 +159,17 @@
   </div>
 </section>
 
+<section class="offer" id="price">
+  <div class="wrap">
+    <h2>Free on one device</h2>
+    <ul>
+      <li><h3>One device</h3><b>Free</b><p>Pass it around the table.</p></li>
+      <li><h3>Everybody on their own device</h3><b>Pay once</b><p>Only the host pays, one time. Joining is free, and so is your first game together.</p></li>
+    </ul>
+    <span class="store">Coming to the App Store</span>
+  </div>
+</section>
+
 <section class="fits">
   <div class="wrap">
     <h2>Fits every table</h2>
@@ -163,10 +189,23 @@
     </ul>
   </div>
 </section>
+
+<section class="story">
+  <div class="wrap">
+    <div class="pair" aria-hidden="true"><i data-tile="yellow"></i><i data-tile="red"></i></div>
+    <div>
+      <h2>Why I made Wallscore</h2>
+      <p>My wife and I often play this game. At the table, with the real tiles, because that is what we like about it.</p>
+      <p>Only the counting got in the way. Every tile counts its neighbors, the floor line comes off, and at the end there are the additional points. It is a puzzle of its own, and it took us a lot of time. We thought that was a shame.</p>
+      <p>So I made Wallscore. The tiles stay on the table and the app does the sums.</p>
+      <p class="by">Maarten, maker of Wallscore</p>
+      <span class="store">Coming to the App Store</span>
+    </div>
+  </div>
+</section>
 </main>
 <footer class="end">
   <div class="wrap">
-    <p class="soon">Coming to the App Store</p>
     <nav aria-label="Pages">
       <a href="index.html" aria-current="page">Wallscore</a>
       <a href="scoring.html">Scoring</a>
@@ -175,6 +214,7 @@
       <a href="nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
     </nav>
     <p class="legal">An independent score keeper for people who own the board game Azul. Not made or endorsed by its publisher.</p>
+    <p class="colophon"><span class="glaze" aria-hidden="true"><i data-tile="blue"></i><i data-tile="yellow"></i><i data-tile="red"></i><i data-tile="black"></i><i data-tile="turquoise"></i></span>© 2026 Maarten Paauw · Paauw.dev</p>
   </div>
 </footer>
 <script src="assets/wallscore.js" defer></script>
