@@ -51,4 +51,4 @@ For another domain, replace `wallscore.paauw.dev` everywhere, including `CNAME`,
 
 - [ ] Add `<meta name="apple-itunes-app" content="app-id=…">` to every page, and `downloadUrl` and `offers` to the structured data of the home pages
 - [ ] Every page has the same button, `<span class="store">`. Replace all of them at once with a link: `perl -pi -e 's|<span class="store">[^<]*</span>|<a class="store" href="LINK">Download on the App Store</a>|g' *.html`, and the same with `Download in de App Store` for `nl/*.html`
-- [ ] Put the price next to "Pay once" and "Eenmalig" in the section with the id `price`, on every page
+- [ ] Check that the price in the section with the id `price`, on every page, is the price set in App Store Connect
