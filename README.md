@@ -5,6 +5,7 @@ The site for Wallscore, in English and Dutch: plain HTML, one stylesheet and one
 | File | What it is |
 | --- | --- |
 | `index.html`, `nl/index.html` | The home page, with a wall you can play on |
+| `scoring.html`, `nl/puntentelling.html` | How the scoring works, with a calculator for the final score |
 | `support.html`, `nl/support.html` | Help. The settings of the app link here |
 | `privacy.html`, `nl/privacy.html` | The privacy policy. The settings of the app link here |
 | `assets/style.css` | The look |
@@ -39,6 +40,15 @@ For another domain, replace `wallscore.paauw.dev` everywhere, including `CNAME`,
 - [ ] Put the name of the publisher in the privacy policy, as it is in the App Store
 - [ ] Read the privacy policy against the app that is released
 
+## To be found
+
+- Every page has its own title, description, canonical address, translation links and structured data. A new page also goes in `sitemap.xml`.
+- All text is in the HTML, because most crawlers of AI assistants do not run scripts.
+- There is no `llms.txt`. Google ignores it and studies find no effect on citations.
+- The name of the board game is used only to say what the app is for, never as a title, in the logo or in the address. It is a trademark of its publisher.
+- [ ] After the launch, add the site to Google Search Console and Bing Webmaster Tools and submit `sitemap.xml`
+
 ## When the app is in the App Store
 
+- [ ] Add `<meta name="apple-itunes-app" content="app-id=…">` to every page, and `downloadUrl` and `offers` to the structured data of the home pages
 - [ ] Replace "Coming to the App Store" and "Binnenkort in de App Store" with Apple's badge and a link

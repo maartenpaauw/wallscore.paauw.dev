@@ -6,6 +6,8 @@ const RIVAL_START = 24;
 const RIVAL_POINTS = [3, 5, 2, 4, 7, 1, 6, 3, 2, 5];
 const OPENING = ["0,1", "1,1", "1,2", "2,2", "3,4", "0,2"];
 
+const FINISHED = ["0,0", "0,1", "0,2", "0,3", "0,4", "1,1", "1,2", "1,3", "2,1", "2,2", "3,1", "4,1", "3,3"];
+
 const WORDS = {
   en: {
     space: (row, column, color) => `Row ${row}, column ${column}, ${color}`,
@@ -81,6 +83,17 @@ function show(nodes, value) {
   }
 }
 
+function wallButton(space, press) {
+  const [row, column] = place(space);
+  const color = colorAt(row, column);
+  const face = element("span", { className: "face" });
+  face.dataset.tile = color;
+  const button = element("button", { type: "button" }, face);
+  button.setAttribute("aria-label", WORDS.space(row + 1, column + 1, WORDS.colors[color]));
+  button.addEventListener("click", press);
+  return button;
+}
+
 function playableWall(phone) {
   const wallElement = phone.querySelector(".wall");
   const scores = phone.querySelectorAll("[data-score]");
@@ -92,16 +105,7 @@ function playableWall(phone) {
   let floor = 0;
   let rivalTurns = 0;
 
-  const buttons = new Map(spaces.map((space) => {
-    const [row, column] = place(space);
-    const color = colorAt(row, column);
-    const face = element("span", { className: "face" });
-    face.dataset.tile = color;
-    const button = element("button", { type: "button" }, face);
-    button.setAttribute("aria-label", WORDS.space(row + 1, column + 1, WORDS.colors[color]));
-    button.addEventListener("click", () => toggle(space));
-    return [space, button];
-  }));
+  const buttons = new Map(spaces.map((space) => [space, wallButton(space, () => toggle(space))]));
   wallElement.append(...buttons.values());
 
   const floorButtons = PENALTIES.map((penalty, index) => {
@@ -286,10 +290,55 @@ function extraPoints(board) {
   whenVisible(board, () => spacesInLine.forEach((space) => wall.place(space, true)));
 }
 
-playableWall(document.querySelector(".phone"));
-tableOfPhones(document.querySelector(".table"));
-document.querySelectorAll(".sum").forEach(extraPoints);
-document.querySelectorAll(".device .mini-wall").forEach((container, index) => {
+function calculator(section) {
+  const board = section.querySelector(".wall");
+  const track = section.querySelector("#track");
+  const wall = new Set(FINISHED);
+
+  const buttons = new Map(spaces.map((space) => {
+    const button = wallButton(space, () => {
+      if (!wall.delete(space)) wall.add(space);
+      render();
+    });
+    return [space, button];
+  }));
+  board.append(...buttons.values());
+  track.addEventListener("input", render);
+
+  function render() {
+    const completed = lines.filter((line) => line.spaces.every((space) => wall.has(space)));
+    let total = Math.max(0, Math.trunc(Number(track.value)) || 0);
+    for (const kind of Object.keys(BONUS)) {
+      const amount = completed.filter((line) => line.kind === kind).length;
+      total += amount * BONUS[kind];
+      section.querySelector(`[data-count="${kind}"]`).textContent = amount;
+    }
+    for (const [space, button] of buttons) {
+      button.className = wall.has(space) ? "tile" : "hint";
+      button.setAttribute("aria-pressed", wall.has(space));
+    }
+    show([section.querySelector("[data-final]")], total);
+  }
+
+  render();
+}
+
+function example(board) {
+  const wall = miniWall(board);
+  board.dataset.tiles.split(" ").forEach((space) => wall.place(space));
+  board.children[spaces.indexOf(board.dataset.fresh)].classList.add("fresh");
+}
+
+function fillDevice(container, index) {
   const wall = miniWall(container);
   shuffled(11 + index * 17).slice(0, Number(container.dataset.fill)).forEach((space) => wall.place(space));
-});
+}
+
+const start = (selector, action) => document.querySelectorAll(selector).forEach(action);
+
+start(".phone", playableWall);
+start(".table", tableOfPhones);
+start("[data-line]", extraPoints);
+start("[data-fill]", fillDevice);
+start(".calculator", calculator);
+start("[data-tiles]", example);

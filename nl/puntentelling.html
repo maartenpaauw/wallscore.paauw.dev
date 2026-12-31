@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zo werkt de puntentelling, met rekenhulp | Wallscore</title>
+<meta name="description" content="Punten per tegel, de vloerlijn en de extra punten, met voorbeelden. Tik je muur aan en de rekenhulp telt je eindstand op.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wallscore">
+<meta property="og:title" content="Zo werkt de puntentelling, met rekenhulp | Wallscore">
+<meta property="og:description" content="Punten per tegel, de vloerlijn en de extra punten, met voorbeelden. Tik je muur aan en de rekenhulp telt je eindstand op.">
+<meta name="theme-color" content="#2a5596">
+<meta property="og:url" content="https://wallscore.paauw.dev/nl/puntentelling.html">
+<meta property="og:image" content="https://wallscore.paauw.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://wallscore.paauw.dev/nl/puntentelling.html">
+<link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/scoring.html">
+<link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/puntentelling.html">
+<link rel="alternate" hreflang="x-default" href="https://wallscore.paauw.dev/scoring.html">
+<meta property="og:locale" content="nl_NL">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://wallscore.paauw.dev/#website",
+   "url": "https://wallscore.paauw.dev/",
+   "name": "Wallscore",
+   "inLanguage": [
+    "en",
+    "nl"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://wallscore.paauw.dev/nl/puntentelling.html",
+   "url": "https://wallscore.paauw.dev/nl/puntentelling.html",
+   "name": "Zo werkt de puntentelling, met rekenhulp | Wallscore",
+   "description": "Punten per tegel, de vloerlijn en de extra punten, met voorbeelden. Tik je muur aan en de rekenhulp telt je eindstand op.",
+   "inLanguage": "nl",
+   "isPartOf": {
+    "@id": "https://wallscore.paauw.dev/#website"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Wallscore",
+     "item": "https://wallscore.paauw.dev/nl/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Zo werkt de puntentelling, met rekenhulp",
+     "item": "https://wallscore.paauw.dev/nl/puntentelling.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="text">
+<a class="skip" href="#main">Naar de inhoud</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Wallscore, startpagina"><img src="../assets/icon.svg" width="40" height="40" alt="">Wallscore</a>
+  <nav aria-label="Hoofdmenu">
+    <a href="puntentelling.html" aria-current="page">Puntentelling</a>
+    <a href="support.html">Hulp</a>
+    <a href="../scoring.html" lang="en" hreflang="en">English</a>
+  </nav>
+</header>
+<main id="main">
+<div class="page-head"><div class="wrap"><h1>Zo werkt de puntentelling</h1><p class="lead">Bij Azul tel je elke tegel zodra hij op je muur ligt. Aan het einde komen er punten bij voor volle lijnen en volle kleuren.</p></div></div>
+<section class="calculator">
+  <div class="wrap">
+    <h2 id="calculator">Tel je eindstand</h2>
+    <div class="board" role="group" aria-label="Jouw muur, tik de tegels aan die je hebt"><div class="wall"></div></div>
+    <div class="sheet">
+        <label for="track">Scorespoor</label>
+        <input id="track" type="number" inputmode="numeric" min="0" max="999" value="48">
+        <dl>
+          <div><dt>Horizontale lijnen</dt><dd><span data-count="row">0</span> × 2</dd></div>
+          <div><dt>Verticale lijnen</dt><dd><span data-count="column">0</span> × 7</dd></div>
+          <div><dt>Kleuren</dt><dd><span data-count="color">0</span> × 10</dd></div>
+        </dl>
+        <p class="final" role="status">Eindstand <b data-final>48</b></p>
+        <p class="note">Voor de gekleurde muur. Op de grijze zijde tellen de lijnen hetzelfde, maar liggen de kleuren ergens anders.</p>
+    </div>
+  </div>
+</section>
+<div class="prose">
+    <h2>Hoeveel punten is een tegel waard?</h2>
+    <ul class="examples">
+      <li><div class="sum" data-tiles="2,2" data-fresh="2,2"></div><b>1 punt</b><span>Een tegel zonder buren.</span></li>
+      <li><div class="sum" data-tiles="2,1 2,2 2,3" data-fresh="2,3"></div><b>3 punten</b><span>Drie tegels naast elkaar.</span></li>
+      <li><div class="sum" data-tiles="2,1 2,2 2,3 1,3" data-fresh="2,3"></div><b>5 punten</b><span>Drie naast elkaar en twee onder elkaar. De nieuwe tegel telt in allebei mee.</span></li>
+    </ul>
+    <p>Alleen tegels die zonder gat aan elkaar liggen tellen mee. Tel van de bovenste naar de onderste rij: een tegel die je net hebt gelegd, is al een buur voor de tegels eronder.</p>
+    <h2>Wat kost de vloerlijn?</h2>
+    <p>Tegels die niet passen gaan naar de vloerlijn en kosten punten: 1, 1, 2, 2, 2, 3 en 3, dus 14 voor een volle lijn. Het startspelerfiche neemt ook een plek in. Je score komt nooit onder nul.</p>
+    <h2>Welke extra punten krijg je aan het einde?</h2>
+    <ul class="plain">
+      <li>2 punten voor elke volle horizontale lijn</li>
+      <li>7 punten voor elke volle verticale lijn</li>
+      <li>10 punten voor elke kleur waarvan alle vijf de tegels op de muur liggen</li>
+    </ul>
+    <h2>Wanneer is het spel afgelopen?</h2>
+    <p>Na de ronde waarin iemand een horizontale lijn van vijf tegels vol maakt.</p>
+    <h2>Wie wint er bij gelijkspel?</h2>
+    <p>De speler met de meeste volle horizontale lijnen. Is dat ook gelijk, dan delen jullie de overwinning.</p>
+    <p class="outro"><a href="index.html">Wallscore doet dit allemaal terwijl jullie spelen. Je tikt aan waar de tegel ligt en de punten staan er.</a></p>
+</div>
+</main>
+<footer class="end">
+  <div class="wrap">
+    <p class="soon">Binnenkort in de App Store</p>
+    <nav aria-label="Pagina’s">
+      <a href="index.html">Wallscore</a>
+      <a href="puntentelling.html" aria-current="page">Puntentelling</a>
+      <a href="support.html">Hulp</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="../scoring.html" lang="en" hreflang="en">English</a>
+    </nav>
+    <p class="legal">Een onafhankelijke scoreteller voor mensen die het bordspel Azul hebben. Niet gemaakt of goedgekeurd door de uitgever.</p>
+  </div>
+</footer>
+<script src="../assets/wallscore.js" defer></script>
+</body>
+</html>
