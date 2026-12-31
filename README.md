@@ -29,15 +29,15 @@ python3 -m http.server
 
 GitHub Pages serves the `main` branch as it is. `CNAME` holds the domain.
 
-1. Add a DNS record for `wallscore.paauw.dev`: a `CNAME` to `maartenpaauw.github.io`.
-2. In the repository, open Settings, Pages, choose the branch `main`, and turn on Enforce HTTPS.
+1. Make the repository public, and `main` the default branch.
+2. Add a DNS record for `wallscore.paauw.dev`: a `CNAME` to `maartenpaauw.github.io`.
+3. In the repository, open Settings, Pages, and choose the branch `main`. Turn on Enforce HTTPS when GitHub allows it. A `.dev` address only opens with HTTPS, so the site appears once the certificate is ready.
 
 For another domain, replace `wallscore.paauw.dev` everywhere, including `CNAME`, `robots.txt` and `sitemap.xml`.
 
 ## Before it goes live
 
-- [ ] Make sure `wallscore@paauw.dev` receives mail. It is on the support and privacy pages
-- [ ] Put the name of the publisher in the privacy policy, as it is in the App Store
+- [ ] Send a test mail to `wallscore@paauw.dev`. It is on the support and privacy pages
 - [ ] Read the privacy policy against the app that is released
 
 ## To be found
