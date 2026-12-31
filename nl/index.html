@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallscore: jullie spelen, de app telt</title>
+<meta name="description" content="Wallscore houdt de punten bij van het tegelspel op tafel. Tik aan waar je tegel ligt en zie elkaars muur en punten, op iPhone en iPad.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wallscore">
+<meta property="og:title" content="Wallscore: jullie spelen, de app telt">
+<meta property="og:description" content="Wallscore houdt de punten bij van het tegelspel op tafel. Tik aan waar je tegel ligt en zie elkaars muur en punten, op iPhone en iPad.">
+<meta name="theme-color" content="#2a5596">
+<meta property="og:url" content="https://wallscore.paauw.dev/nl/">
+<meta property="og:image" content="https://wallscore.paauw.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://wallscore.paauw.dev/nl/">
+<link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/">
+<link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/">
+<link rel="alternate" hreflang="x-default" href="https://wallscore.paauw.dev/">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Naar de inhoud</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Wallscore, startpagina"><img src="../assets/icon.svg" width="40" height="40" alt="">Wallscore</a>
+  <a href="../index.html" lang="en" hreflang="en">English</a>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="pitch">
+      <h1>Jullie spelen,<br>de app telt</h1>
+      <p class="lead">Wallscore houdt de punten bij van het tegelspel op tafel. Tik aan waar je tegel ligt.</p>
+      <p class="badge">Binnenkort in de App Store</p>
+      <div class="tray" role="group" aria-label="Pak een tegel">
+        <p aria-hidden="true">Pak een tegel</p>
+        <div class="loose"></div>
+      </div>
+    </div>
+    <div class="phone" role="group" aria-label="Probeer de muur">
+      <div class="players">
+        <p class="player me"><span>Jij</span><b data-score>0</b></p>
+        <p class="player"><span>Noor</span><b data-rival>24</b></p>
+      </div>
+      <div class="wall"></div>
+      <div class="floor">
+        <p>Vloerlijn</p>
+        <div class="spaces"></div>
+      </div>
+      <div class="total">
+        <button type="button" class="again" aria-label="Begin opnieuw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.3-5.2M7.5 3v4.2h4.2"/></svg></button>
+        <p role="status">Nieuwe score <b data-score>0</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="together">
+  <div class="wrap">
+    <div class="copy">
+      <h2>Eén tafel, alle&nbsp;telefoons</h2>
+      <p>Deel de code en iedereen ziet meteen elkaars muur en punten. Dat gaat rechtstreeks van telefoon naar telefoon, dus je kunt ook zonder internet spelen.</p>
+      <p>Maar één telefoon? Geef hem door.</p>
+    </div>
+    <div class="table" role="img" aria-label="Vier telefoons rond een tafel. Elke telefoon toont de muur en de punten van zijn speler.">
+        <div class="seat south"><div class="mini-phone" data-player="Noor"><p>Noor<b>0</b></p><div class="mini-wall"></div></div></div>
+        <div class="seat west"><div class="mini-phone" data-player="Sam"><p>Sam<b>0</b></p><div class="mini-wall"></div></div></div>
+        <div class="seat north"><div class="mini-phone" data-player="Lou"><p>Lou<b>0</b></p><div class="mini-wall"></div></div></div>
+        <div class="seat east"><div class="mini-phone" data-player="Kim"><p>Kim<b>0</b></p><div class="mini-wall"></div></div></div>
+        <p class="code"><span>K</span><span>7</span><span>R</span><span>M</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="extra">
+  <div class="wrap">
+    <h2>De extra punten?<br>Al geteld.</h2>
+    <ul>
+      <li><div class="sum" data-line="row"></div><b>+2</b><span>Horizontale lijn</span></li>
+      <li><div class="sum" data-line="column"></div><b>+7</b><span>Verticale lijn</span></li>
+      <li><div class="sum" data-line="color"></div><b>+10</b><span>Alle vijf van één kleur</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fits">
+  <div class="wrap">
+    <h2>Past op elke tafel</h2>
+    <div class="devices" role="img" aria-label="Dezelfde muur op een iPhone, een opengevouwen iPhone Duo en een iPad.">
+      <div class="device iphone"><div class="mini-wall" data-fill="9"></div></div>
+      <div class="device duo"><div class="mini-wall" data-fill="14"></div></div>
+      <div class="device ipad"><div class="mini-wall" data-fill="19"></div></div>
+    </div>
+    <ul>
+      <li>iPhone, iPhone Duo en iPad</li>
+      <li>Gekleurde muur en grijze zijde</li>
+        <li>2 tot 4 spelers</li>
+        <li>Spellen in je eigen iCloud</li>
+        <li>Geen account</li>
+        <li>Nederlands en Engels</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="end">
+  <div class="wrap">
+    <p class="soon">Binnenkort in de App Store</p>
+    <nav aria-label="Pagina’s">
+      <a href="index.html" aria-current="page">Wallscore</a>
+      <a href="support.html">Hulp</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="../index.html" lang="en" hreflang="en">English</a>
+    </nav>
+    <p class="legal">Een onafhankelijke scoreteller voor mensen die het bordspel Azul hebben. Niet gemaakt of goedgekeurd door de uitgever.</p>
+  </div>
+</footer>
+<script src="../assets/wallscore.js" defer></script>
+</body>
+</html>

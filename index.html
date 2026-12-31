@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallscore: you play, the app counts</title>
+<meta name="description" content="Wallscore keeps the score of the tile game on your table. Tap where your tile lands and see each other’s walls and points, on iPhone and iPad.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wallscore">
+<meta property="og:title" content="Wallscore: you play, the app counts">
+<meta property="og:description" content="Wallscore keeps the score of the tile game on your table. Tap where your tile lands and see each other’s walls and points, on iPhone and iPad.">
+<meta name="theme-color" content="#2a5596">
+<meta property="og:url" content="https://wallscore.paauw.dev/">
+<meta property="og:image" content="https://wallscore.paauw.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://wallscore.paauw.dev/">
+<link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/">
+<link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/">
+<link rel="alternate" hreflang="x-default" href="https://wallscore.paauw.dev/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Wallscore, home"><img src="assets/icon.svg" width="40" height="40" alt="">Wallscore</a>
+  <a href="nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="pitch">
+      <h1>You play,<br>the app counts</h1>
+      <p class="lead">Wallscore keeps the score of the tile game on your table. Tap where your tile lands.</p>
+      <p class="badge">Coming to the App Store</p>
+      <div class="tray" role="group" aria-label="Grab a tile">
+        <p aria-hidden="true">Grab a tile</p>
+        <div class="loose"></div>
+      </div>
+    </div>
+    <div class="phone" role="group" aria-label="Try the wall">
+      <div class="players">
+        <p class="player me"><span>You</span><b data-score>0</b></p>
+        <p class="player"><span>Noor</span><b data-rival>24</b></p>
+      </div>
+      <div class="wall"></div>
+      <div class="floor">
+        <p>Floor line</p>
+        <div class="spaces"></div>
+      </div>
+      <div class="total">
+        <button type="button" class="again" aria-label="Start again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.3-5.2M7.5 3v4.2h4.2"/></svg></button>
+        <p role="status">New score <b data-score>0</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="together">
+  <div class="wrap">
+    <div class="copy">
+      <h2>One table, all&nbsp;your phones</h2>
+      <p>Share the code and everybody sees each other’s wall and points right away. It goes straight from phone to phone, so you can play without internet.</p>
+      <p>Only one phone? Pass it around.</p>
+    </div>
+    <div class="table" role="img" aria-label="Four phones around a table. Every phone shows the wall and the points of its player.">
+        <div class="seat south"><div class="mini-phone" data-player="Noor"><p>Noor<b>0</b></p><div class="mini-wall"></div></div></div>
+        <div class="seat west"><div class="mini-phone" data-player="Sam"><p>Sam<b>0</b></p><div class="mini-wall"></div></div></div>
+        <div class="seat north"><div class="mini-phone" data-player="Lou"><p>Lou<b>0</b></p><div class="mini-wall"></div></div></div>
+        <div class="seat east"><div class="mini-phone" data-player="Kim"><p>Kim<b>0</b></p><div class="mini-wall"></div></div></div>
+        <p class="code"><span>K</span><span>7</span><span>R</span><span>M</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="extra">
+  <div class="wrap">
+    <h2>The additional points?<br>Already added.</h2>
+    <ul>
+      <li><div class="sum" data-line="row"></div><b>+2</b><span>Horizontal line</span></li>
+      <li><div class="sum" data-line="column"></div><b>+7</b><span>Vertical line</span></li>
+      <li><div class="sum" data-line="color"></div><b>+10</b><span>All five of one color</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fits">
+  <div class="wrap">
+    <h2>Fits every table</h2>
+    <div class="devices" role="img" aria-label="The same wall on an iPhone, an unfolded iPhone Duo and an iPad.">
+      <div class="device iphone"><div class="mini-wall" data-fill="9"></div></div>
+      <div class="device duo"><div class="mini-wall" data-fill="14"></div></div>
+      <div class="device ipad"><div class="mini-wall" data-fill="19"></div></div>
+    </div>
+    <ul>
+      <li>iPhone, iPhone Duo and iPad</li>
+      <li>Colored wall and gray side</li>
+        <li>2 to 4 players</li>
+        <li>Games in your own iCloud</li>
+        <li>No account</li>
+        <li>English and Dutch</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="end">
+  <div class="wrap">
+    <p class="soon">Coming to the App Store</p>
+    <nav aria-label="Pages">
+      <a href="index.html" aria-current="page">Wallscore</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+    </nav>
+    <p class="legal">An independent score keeper for people who own the board game Azul. Not made or endorsed by its publisher.</p>
+  </div>
+</footer>
+<script src="assets/wallscore.js" defer></script>
+</body>
+</html>
