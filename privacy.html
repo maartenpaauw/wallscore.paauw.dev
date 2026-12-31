@@ -17,17 +17,67 @@
 <link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/privacy.html">
 <link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://wallscore.paauw.dev/privacy.html">
+<meta property="og:locale" content="en_US">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://wallscore.paauw.dev/#website",
+   "url": "https://wallscore.paauw.dev/",
+   "name": "Wallscore",
+   "inLanguage": [
+    "en",
+    "nl"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://wallscore.paauw.dev/privacy.html",
+   "url": "https://wallscore.paauw.dev/privacy.html",
+   "name": "Privacy policy | Wallscore",
+   "description": "Wallscore collects nothing. Your games stay on your devices, in your own iCloud and with the people you play with.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://wallscore.paauw.dev/#website"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Wallscore",
+     "item": "https://wallscore.paauw.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Privacy policy",
+     "item": "https://wallscore.paauw.dev/privacy.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body class="text">
 <a class="skip" href="#main">Skip to the content</a>
 <header class="top">
   <a class="brand" href="index.html" aria-label="Wallscore, home"><img src="assets/icon.svg" width="40" height="40" alt="">Wallscore</a>
-  <a href="nl/privacy.html" lang="nl" hreflang="nl">Nederlands</a>
+  <nav aria-label="Main">
+    <a href="scoring.html">Scoring</a>
+    <a href="support.html">Support</a>
+    <a href="nl/privacy.html" lang="nl" hreflang="nl">Nederlands</a>
+  </nav>
 </header>
 <main id="main">
 <div class="page-head privacy"><div class="wrap"><h1>Privacy policy</h1></div></div>
@@ -39,6 +89,10 @@
 
     <h2>Your iCloud</h2>
     <p>If you use iCloud, your name and your games are also in the private part of your own iCloud, so your other devices have them. Apple stores them for you. We cannot see them. Without iCloud everything stays on your device.</p>
+
+    <h2>Buying</h2>
+    <p>A purchase goes through Apple. The app only learns that you bought it, never how you pay, and sends nothing to us.</p>
+    <p>To know whether you already used your free game together, the app remembers a random number for every finished game you hosted for others. Those numbers are on your device and in your own iCloud. They hold no names and no points, and they stay when you delete the game.</p>
 
     <h2>The people you play with</h2>
     <p>When you play on several devices, they connect directly to each other, over the local network or straight from device to device. That is why iOS asks for access to the local network.</p>
@@ -53,8 +107,8 @@
     <h2>This website</h2>
     <p>This website has no cookies and no tracking, and loads nothing from other companies. The company that hosts it may record technical details of each visit, such as your IP address, to keep the site running and secure.</p>
 
-    <h2>Questions</h2>
-    <p>Mail <a href="mailto:wallscore@paauw.dev">wallscore@paauw.dev</a>. We use your address and your message only to answer you.</p>
+    <h2>Who is responsible</h2>
+    <p>Wallscore is published by Paauw.dev, in the Netherlands. For questions about your privacy, mail <a href="mailto:wallscore@paauw.dev">wallscore@paauw.dev</a>. We use your address and your message only to answer you.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version appears here with a new date.</p>
@@ -66,6 +120,7 @@
     <p class="soon">Coming to the App Store</p>
     <nav aria-label="Pages">
       <a href="index.html">Wallscore</a>
+      <a href="scoring.html">Scoring</a>
       <a href="support.html">Support</a>
       <a href="privacy.html" aria-current="page">Privacy</a>
       <a href="nl/privacy.html" lang="nl" hreflang="nl">Nederlands</a>

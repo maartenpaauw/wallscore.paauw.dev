@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wallscore: jullie spelen, de app telt</title>
-<meta name="description" content="Wallscore houdt de punten bij van het tegelspel op tafel. Tik aan waar je tegel ligt en zie elkaars muur en punten, op iPhone en iPad.">
+<title>Wallscore: onafhankelijke scoreteller voor het bordspel Azul</title>
+<meta name="description" content="Houd de punten van het bordspel Azul bij op iPhone en iPad. Een onafhankelijke app: tik aan waar je tegel ligt en zie elkaars muur en punten.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wallscore">
-<meta property="og:title" content="Wallscore: jullie spelen, de app telt">
-<meta property="og:description" content="Wallscore houdt de punten bij van het tegelspel op tafel. Tik aan waar je tegel ligt en zie elkaars muur en punten, op iPhone en iPad.">
+<meta property="og:title" content="Wallscore: onafhankelijke scoreteller voor het bordspel Azul">
+<meta property="og:description" content="Houd de punten van het bordspel Azul bij op iPhone en iPad. Een onafhankelijke app: tik aan waar je tegel ligt en zie elkaars muur en punten.">
 <meta name="theme-color" content="#2a5596">
 <meta property="og:url" content="https://wallscore.paauw.dev/nl/">
 <meta property="og:image" content="https://wallscore.paauw.dev/assets/og.png">
@@ -17,17 +17,73 @@
 <link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/">
 <link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/">
 <link rel="alternate" hreflang="x-default" href="https://wallscore.paauw.dev/">
+<meta property="og:locale" content="nl_NL">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="preload" href="../assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://wallscore.paauw.dev/#website",
+   "url": "https://wallscore.paauw.dev/",
+   "name": "Wallscore",
+   "inLanguage": [
+    "en",
+    "nl"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://wallscore.paauw.dev/nl/",
+   "url": "https://wallscore.paauw.dev/nl/",
+   "name": "Wallscore: onafhankelijke scoreteller voor het bordspel Azul",
+   "description": "Houd de punten van het bordspel Azul bij op iPhone en iPad. Een onafhankelijke app: tik aan waar je tegel ligt en zie elkaars muur en punten.",
+   "inLanguage": "nl",
+   "isPartOf": {
+    "@id": "https://wallscore.paauw.dev/#website"
+   },
+   "about": {
+    "@id": "https://wallscore.paauw.dev/#app"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://wallscore.paauw.dev/#app",
+   "name": "Wallscore",
+   "url": "https://wallscore.paauw.dev/",
+   "description": "Wallscore houdt de punten bij van het bordspel Azul op iPhone en iPad. Spelers tikken aan waar hun tegels liggen en zien elkaars muur en punten.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "iOS 18, iPadOS 18",
+   "inLanguage": [
+    "en",
+    "nl"
+   ],
+   "image": "https://wallscore.paauw.dev/assets/og.png",
+   "featureList": [
+    "Telt tegels, vloerlijn en extra punten",
+    "2 tot 4 spelers, op eigen toestellen of op één toestel",
+    "Werkt zonder internet en zonder account",
+    "Gekleurde muur en grijze zijde"
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Naar de inhoud</a>
 <header class="top">
   <a class="brand" href="index.html" aria-label="Wallscore, startpagina"><img src="../assets/icon.svg" width="40" height="40" alt="">Wallscore</a>
-  <a href="../index.html" lang="en" hreflang="en">English</a>
+  <nav aria-label="Hoofdmenu">
+    <a href="puntentelling.html">Puntentelling</a>
+    <a href="support.html">Hulp</a>
+    <a href="../index.html" lang="en" hreflang="en">English</a>
+  </nav>
 </header>
 <main id="main">
 <section class="hero">
@@ -84,12 +140,14 @@
       <li><div class="sum" data-line="column"></div><b>+7</b><span>Verticale lijn</span></li>
       <li><div class="sum" data-line="color"></div><b>+10</b><span>Alle vijf van één kleur</span></li>
     </ul>
+    <p class="more"><a href="puntentelling.html">Zo werkt de puntentelling</a></p>
   </div>
 </section>
 
 <section class="fits">
   <div class="wrap">
     <h2>Past op elke tafel</h2>
+    <p class="about">Wallscore is een onafhankelijke scoreteller voor het bordspel Azul. Jullie spelen het basisspel met de echte tegels, op de gekleurde muur of de grijze zijde, en de app houdt de punten bij.</p>
     <div class="devices" role="img" aria-label="Dezelfde muur op een iPhone, een opengevouwen iPhone Duo en een iPad.">
       <div class="device iphone"><div class="mini-wall" data-fill="9"></div></div>
       <div class="device duo"><div class="mini-wall" data-fill="14"></div></div>
@@ -111,6 +169,7 @@
     <p class="soon">Binnenkort in de App Store</p>
     <nav aria-label="Pagina’s">
       <a href="index.html" aria-current="page">Wallscore</a>
+      <a href="puntentelling.html">Puntentelling</a>
       <a href="support.html">Hulp</a>
       <a href="privacy.html">Privacy</a>
       <a href="../index.html" lang="en" hreflang="en">English</a>

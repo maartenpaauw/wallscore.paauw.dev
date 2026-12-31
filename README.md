@@ -5,6 +5,7 @@ The site for Wallscore, in English and Dutch: plain HTML, one stylesheet and one
 | File | What it is |
 | --- | --- |
 | `index.html`, `nl/index.html` | The home page, with a wall you can play on |
+| `scoring.html`, `nl/puntentelling.html` | How the scoring works, with a calculator for the final score |
 | `support.html`, `nl/support.html` | Help. The settings of the app link here |
 | `privacy.html`, `nl/privacy.html` | The privacy policy. The settings of the app link here |
 | `assets/style.css` | The look |
@@ -28,17 +29,26 @@ python3 -m http.server
 
 GitHub Pages serves the `main` branch as it is. `CNAME` holds the domain.
 
-1. Add a DNS record for `wallscore.paauw.dev`: a `CNAME` to `maartenpaauw.github.io`.
-2. In the repository, open Settings, Pages, choose the branch `main`, and turn on Enforce HTTPS.
+1. Make the repository public, and `main` the default branch.
+2. Add a DNS record for `wallscore.paauw.dev`: a `CNAME` to `maartenpaauw.github.io`.
+3. In the repository, open Settings, Pages, and choose the branch `main`. Turn on Enforce HTTPS when GitHub allows it. A `.dev` address only opens with HTTPS, so the site appears once the certificate is ready.
 
 For another domain, replace `wallscore.paauw.dev` everywhere, including `CNAME`, `robots.txt` and `sitemap.xml`.
 
 ## Before it goes live
 
-- [ ] Make sure `wallscore@paauw.dev` receives mail. It is on the support and privacy pages
-- [ ] Put the name of the publisher in the privacy policy, as it is in the App Store
+- [ ] Send a test mail to `wallscore@paauw.dev`. It is on the support and privacy pages
 - [ ] Read the privacy policy against the app that is released
+
+## To be found
+
+- Every page has its own title, description, canonical address, translation links and structured data. A new page also goes in `sitemap.xml`.
+- All text is in the HTML, because most crawlers of AI assistants do not run scripts.
+- There is no `llms.txt`. Google ignores it and studies find no effect on citations.
+- The name of the board game is used only to say what the app is for, in the text, titles and descriptions, next to the word independent. Never in the name, the logo or the address. It is a trademark of its publisher.
+- [ ] After the launch, add the site to Google Search Console and Bing Webmaster Tools and submit `sitemap.xml`
 
 ## When the app is in the App Store
 
+- [ ] Add `<meta name="apple-itunes-app" content="app-id=…">` to every page, and `downloadUrl` and `offers` to the structured data of the home pages
 - [ ] Replace "Coming to the App Store" and "Binnenkort in de App Store" with Apple's badge and a link

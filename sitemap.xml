@@ -1,9 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wallscore.paauw.dev/</loc></url>
-  <url><loc>https://wallscore.paauw.dev/support.html</loc></url>
-  <url><loc>https://wallscore.paauw.dev/privacy.html</loc></url>
-  <url><loc>https://wallscore.paauw.dev/nl/</loc></url>
-  <url><loc>https://wallscore.paauw.dev/nl/support.html</loc></url>
-  <url><loc>https://wallscore.paauw.dev/nl/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://wallscore.paauw.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/scoring.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/scoring.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/puntentelling.html"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/nl/puntentelling.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/scoring.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/puntentelling.html"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/support.html"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/nl/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/support.html"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/nl/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/privacy.html"/>
+  </url>
 </urlset>
