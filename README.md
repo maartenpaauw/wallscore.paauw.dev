@@ -37,7 +37,6 @@ For another domain, replace `wallscore.paauw.dev` everywhere, including `CNAME`,
 
 ## Before it goes live
 
-- [ ] Send a test mail to `wallscore@paauw.dev`. It is on the support and privacy pages
 - [ ] Read the privacy policy against the app that is released
 
 ## To be found
@@ -51,4 +50,5 @@ For another domain, replace `wallscore.paauw.dev` everywhere, including `CNAME`,
 ## When the app is in the App Store
 
 - [ ] Add `<meta name="apple-itunes-app" content="app-id=…">` to every page, and `downloadUrl` and `offers` to the structured data of the home pages
-- [ ] Replace "Coming to the App Store" and "Binnenkort in de App Store" with Apple's badge and a link
+- [ ] Every page has the same button, `<span class="store">`. Replace all of them at once with a link: `perl -pi -e 's|<span class="store">[^<]*</span>|<a class="store" href="LINK">Download on the App Store</a>|g' *.html`, and the same with `Download in de App Store` for `nl/*.html`
+- [ ] Put the price next to "Pay once" and "Eenmalig" in the section with the id `price`, on every page
