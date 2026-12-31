@@ -45,7 +45,8 @@ For another domain, replace `wallscore.paauw.dev` everywhere, including `CNAME`,
 - All text is in the HTML, because most crawlers of AI assistants do not run scripts.
 - There is no `llms.txt`. Google ignores it and studies find no effect on citations.
 - The name of the board game is used only to say what the app is for, in the text, titles and descriptions, next to the word independent. Never in the name, the logo or the address. It is a trademark of its publisher.
-- [ ] After the launch, add the site to Google Search Console and Bing Webmaster Tools and submit `sitemap.xml`
+- `googleacae2b15571371c9.html` proves to Google Search Console who owns the site. Keep it.
+- [ ] Add the site to Bing Webmaster Tools and submit `sitemap.xml`
 
 ## When the app is in the App Store
 
