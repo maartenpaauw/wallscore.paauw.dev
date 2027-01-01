@@ -1,6 +1,6 @@
 # The Wallscore website
 
-The site for Wallscore, in English and Dutch: plain HTML, one stylesheet and one script. There is no build step and nothing loads from other companies.
+The site for Wallscore, in English and Dutch: plain HTML, one stylesheet and one script. There is no build step, except for the pages of shared scores, and nothing loads from other companies.
 
 | File | What it is |
 | --- | --- |
@@ -8,9 +8,27 @@ The site for Wallscore, in English and Dutch: plain HTML, one stylesheet and one
 | `scoring.html`, `nl/puntentelling.html` | How the scoring works, with a calculator for the final score |
 | `support.html`, `nl/support.html` | Help. The settings of the app link here |
 | `privacy.html`, `nl/privacy.html` | The privacy policy. The settings of the app link here |
+| `beat/`, `nl/versla/` | The pages behind a shared score |
 | `assets/style.css` | The look |
 | `assets/wallscore.js` | The wall, the phones on the table and the scoring |
 | `assets/tile-*.svg`, `assets/icon.svg` | The tiles and the icon, the same drawings as in the app |
+
+## Shared scores
+
+The app shares a score as `/beat/87/#1.c.<25 digits>.Anna`, or `/nl/versla/87/#…` in Dutch. Every score from 0 to 240 has its own page and picture in both languages, because an app that shows a preview of a link runs no scripts. The part after `#` holds the version, the colored wall (`c`) or the gray side (`g`), the wall from the top left (0 empty, 1 blue, 2 yellow, 3 red, 4 black, 5 turquoise) and the name. A browser never sends that part to the server. `assets/beat.js` draws it.
+
+`beat/`, `nl/versla/` and `assets/beat/` are made by a script. It takes the price, the button and the footer from `support.html`. Run it again when one of those changes:
+
+```sh
+node tools/beat.js
+```
+
+Only when the pictures change, with Playwright and Pillow installed:
+
+```sh
+node tools/beat.js posters
+python3 tools/shrink.py assets/beat
+```
 
 ## Preview
 

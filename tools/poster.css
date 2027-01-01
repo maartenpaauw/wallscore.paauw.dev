@@ -1,0 +1,10 @@
+body { display: grid; grid-template-columns: 270px 660px 270px; width: 1200px; height: 630px; overflow: hidden; background: var(--blue); color: #ffffff; }
+.left, .right { display: grid; grid-template-columns: repeat(2, 150px); gap: 18px; align-content: center; rotate: -7deg; }
+.left { margin-left: -80px; }
+.right { margin-left: 40px; }
+i { display: block; width: 150px; height: 150px; }
+.middle { display: grid; justify-items: center; align-content: center; text-align: center; }
+.middle b { font-size: 128px; font-weight: 900; line-height: 1; letter-spacing: -0.04em; }
+.middle .score { font-size: 330px; line-height: 0.85; }
+.middle p { margin-top: 26px; font-size: 88px; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+.middle small { margin-top: 34px; font-size: 34px; font-weight: 700; color: var(--yellow); }
