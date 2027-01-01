@@ -3,7 +3,7 @@
     "details": [
       {
         "appIDs": ["XXJT57PCXD.dev.paauw.wallscore"],
-        "components": [{ "/": "/beat/*" }, { "/": "/nl/versla/*" }]
+        "components": [{ "/": "/beat/*", "#": "1.*" }, { "/": "/nl/versla/*", "#": "1.*" }]
       }
     ]
   }
