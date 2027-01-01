@@ -68,7 +68,7 @@ function sharedEnding(language, score) {
   const store = offer.match(/<(span|a) class="store".*?<\/\1>/)[0];
   const absolute = footer
     .replaceAll(' aria-current="page"', "")
-    .replace(/href="([^"]+)"( lang="[^"]+")?/g, (_, target, translated) =>
+    .replace(/href="(?!https:)([^"]+)"( lang="[^"]+")?/g, (_, target, translated) =>
       translated
         ? `href="${address(other, score)}"${translated}`
         : `href="${new URL(target, SITE + home).pathname.replace(/index\.html$/, "")}"`
