@@ -92,7 +92,7 @@ function html(language, score) {
 <html lang="${language}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${title}</title>
 <meta name="description" content="${description}">
 <meta property="og:type" content="website">
@@ -114,6 +114,7 @@ ${indexing}<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/beat.js" defer></script>
+<script src="/assets/footer.js" defer></script>
 </head>
 <body class="beat">
 <a class="skip" href="#main">${words.skip}</a>
