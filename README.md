@@ -11,6 +11,7 @@ The site for Wallscore, in English and Dutch: plain HTML, one stylesheet and one
 | `beat/`, `nl/versla/` | The pages behind a shared score |
 | `assets/style.css` | The look |
 | `assets/wallscore.js` | The wall, the phones on the table and the scoring |
+| `assets/footer.js` | Marks the footer while it is on screen, for the colors of Safari |
 | `assets/tile-*.svg`, `assets/icon.svg` | The tiles and the icon, the same drawings as in the app |
 
 ## Shared scores
@@ -43,6 +44,7 @@ python3 -m http.server
 - There are no comments in the code. A better name says it.
 - Change the English and the Dutch page together. The header and footer are repeated in every page.
 - Use the words of the app. They are in `docs/domain.md` of the app.
+- Safari on iPhone colors the area around the page. At the top it takes the background of `html` and `body`, which is the blue of the header. At the bottom, `.under` and the layer behind `.end` in `assets/style.css` give it the color of the footer.
 - The scoring follows `ScoreDomain` in the app.
 
 ## Put it online
