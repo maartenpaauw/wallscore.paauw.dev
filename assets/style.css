@@ -27,15 +27,17 @@
 
 * { box-sizing: border-box; min-width: 0; }
 
-html { -webkit-text-size-adjust: 100%; }
+html { background: var(--blue); -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--page);
+  background: var(--blue);
   color: var(--ink);
   font: 400 1.0625rem/1.55 Rubik, ui-rounded, system-ui, sans-serif;
   overflow-x: clip;
 }
+
+main { display: flow-root; background: var(--page); }
 
 h1, h2, p, ul { margin: 0; }
 ul { padding: 0; list-style: none; }
@@ -640,6 +642,7 @@ details[open] summary::after { rotate: 45deg; }
 }
 
 .lost { display: grid; place-items: center; min-height: 100vh; padding: 1.25rem; background: var(--blue); color: #ffffff; text-align: center; }
+.lost main { background: none; }
 .lost p { display: flex; justify-content: center; gap: 1.8rem; margin-top: 1.6rem; font-weight: 600; }
 .gap { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.7rem; width: min(100%, 24rem); margin: 0 auto 2rem; }
 .gap i { aspect-ratio: 1; border-radius: 18%; }
