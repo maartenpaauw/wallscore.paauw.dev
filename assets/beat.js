@@ -6,6 +6,7 @@ const INVISIBLE = /[\p{Cc}\u200e\u200f\u202a-\u202e\u2066-\u2069]/gu;
 const challenger = document.querySelector(".challenger");
 const trophy = document.querySelector(".trophy");
 const loot = document.querySelector(".loot");
+const share = document.querySelector(".share");
 const translations = document.querySelectorAll("a[hreflang]");
 
 function decode(text) {
@@ -44,7 +45,18 @@ function showChallenge() {
   loot.hidden = hasWall;
   trophy.replaceChildren(...tiles.map(drawTile));
   for (const link of translations) link.hash = location.hash;
+  if (tiles.length) document.querySelector("link[rel=canonical]")?.remove();
 }
 
+async function sharePage() {
+  try {
+    await navigator.share({ url: location.href });
+  } catch (error) {
+    if (error.name !== "AbortError") throw error;
+  }
+}
+
+share.hidden = !navigator.share;
+share.addEventListener("click", sharePage);
 addEventListener("hashchange", showChallenge);
 showChallenge();

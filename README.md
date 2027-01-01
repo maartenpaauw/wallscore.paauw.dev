@@ -17,6 +17,8 @@ The site for Wallscore, in English and Dutch: plain HTML, one stylesheet and one
 
 The app shares a score as `/beat/87/#1.c.<25 digits>.Anna`, or `/nl/versla/87/#…` in Dutch. Every score from 0 to 240 has its own page and picture in both languages, because an app that shows a preview of a link runs no scripts. The part after `#` holds the version, the colored wall (`c`) or the gray side (`g`), the wall from the top left (0 empty, 1 blue, 2 yellow, 3 red, 4 black, 5 turquoise) and the name. A browser never sends that part to the server. `assets/beat.js` draws it.
 
+The pages per score have `noindex` and no canonical address. Safari and Chrome share the canonical address instead of the one in the address bar, and that would drop the score, the name and the wall.
+
 `beat/`, `nl/versla/` and `assets/beat/` are made by a script. It takes the price, the button and the footer from `support.html`. Run it again when one of those changes:
 
 ```sh

@@ -17,6 +17,7 @@ const LANGUAGES = {
     points: (score) => (score === 1 ? "1 point" : `${score} points`),
     lead: "Play with the real tiles. Wallscore keeps the score.",
     wall: "The wall",
+    share: "Share",
     overviewTitle: "Beat me: challenge somebody with your score | Wallscore",
     overviewDescription: "Share your final score and your wall, and see who beats you. Wallscore is an independent score keeper for the board game Azul on iPhone and iPad.",
     skip: "Skip to the content",
@@ -35,6 +36,7 @@ const LANGUAGES = {
     points: (score) => (score === 1 ? "1 punt" : `${score} punten`),
     lead: "Speel met de echte tegels. Wallscore telt de punten.",
     wall: "De muur",
+    share: "Deel",
     overviewTitle: "Versla mij: daag iemand uit met je score | Wallscore",
     overviewDescription: "Deel je eindscore en je muur, en kijk wie jou verslaat. Wallscore is een onafhankelijke scoreteller voor het bordspel Azul op iPhone en iPad.",
     skip: "Naar de inhoud",
@@ -82,7 +84,10 @@ function html(language, score) {
   const title = isOverview ? words.overviewTitle : `${words.points(score)}. ${challenge}`;
   const description = isOverview ? words.overviewDescription : words.lead;
   const alternate = (hreflang, target) => `<link rel="alternate" hreflang="${hreflang}" href="${SITE}${address(target, OVERVIEW)}">\n`;
-  const alternates = isOverview ? alternate("en", "en") + alternate("nl", "nl") + alternate("x-default", "en") : "";
+  const canonical = `<link rel="canonical" href="${SITE}${words.folder}">\n`;
+  const indexing = isOverview
+    ? canonical + alternate("en", "en") + alternate("nl", "nl") + alternate("x-default", "en")
+    : `<meta name="robots" content="noindex, follow">\n`;
   return `<!DOCTYPE html>
 <html lang="${language}">
 <head>
@@ -103,8 +108,7 @@ function html(language, score) {
 <meta property="og:locale" content="${words.locale}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2a5596">
-<link rel="canonical" href="${SITE}${words.folder}">
-${alternates}<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+${indexing}<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
@@ -127,7 +131,10 @@ ${words.links.map(([target, name]) => `    <a href="${target}">${name}</a>`).joi
       <p class="challenger" hidden><bdi></bdi></p>
       <h1>${isOverview ? "" : `${words.points(score)}.<br>`}${challenge}</h1>
       <p class="lead">${words.lead}</p>
-      ${store}
+      <div class="actions">
+        ${store}
+        <button type="button" class="share" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M7.5 7.5 12 3l4.5 4.5M6.5 11H5v9.5h14V11h-1.5"/></svg>${words.share}</button>
+      </div>
     </div>
     <div class="loot" aria-hidden="true">${colorsFrom(score ?? 0, 9).map(tile).join("")}</div>
     <div class="trophy" role="img" aria-label="${words.wall}" hidden></div>
