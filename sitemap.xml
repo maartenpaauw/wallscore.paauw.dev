@@ -40,4 +40,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/privacy.html"/>
   </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/beat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/beat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/versla/"/>
+  </url>
+  <url>
+    <loc>https://wallscore.paauw.dev/nl/versla/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wallscore.paauw.dev/beat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://wallscore.paauw.dev/nl/versla/"/>
+  </url>
 </urlset>

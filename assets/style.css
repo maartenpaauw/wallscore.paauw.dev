@@ -641,6 +641,18 @@ details[open] summary::after { rotate: 45deg; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
+.beat .hero .wrap { align-items: center; gap: 3rem; }
+.beat .offer { background: #1c6a74; }
+.beat .hero h1 { font-size: clamp(3.2rem, 10vw, 6.6rem); font-weight: 900; }
+.challenger { margin: 0 0 0.8rem; font-size: clamp(1.5rem, 4vw, 2.4rem); font-weight: 800; line-height: 1.1; color: var(--yellow); overflow-wrap: anywhere; }
+.loot, .trophy { display: grid; width: min(100%, 23.5rem); }
+.loot { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 17rem; rotate: -6deg; }
+.trophy { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; padding: 1.1rem; border-radius: 2rem; background: var(--inlay); }
+.loot[hidden], .trophy[hidden] { display: none; }
+.loot i, .trophy i { aspect-ratio: 1; }
+.trophy i:not([data-tile]) { border-radius: 18%; background: #d9d4c8; }
+.trophy [data-tile] { animation: land 0.45s var(--bounce) backwards; animation-delay: calc(var(--order) * 45ms); }
+
 .lost { display: grid; place-items: center; min-height: 100vh; padding: 1.25rem; background: var(--blue); color: #ffffff; text-align: center; }
 .lost main { background: none; }
 .lost p { display: flex; justify-content: center; gap: 1.8rem; margin-top: 1.6rem; font-weight: 600; }

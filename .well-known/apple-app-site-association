@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["XXJT57PCXD.dev.paauw.wallscore"],
+        "components": [{ "/": "/beat/*" }, { "/": "/nl/versla/*" }]
+      }
+    ]
+  }
+}
