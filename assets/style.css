@@ -37,6 +37,18 @@ body {
   overflow-x: clip;
 }
 
+@supports (-webkit-touch-callout: none) {
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 9;
+    height: 6px;
+    background: var(--blue);
+    pointer-events: none;
+  }
+}
+
 main { display: flow-root; background: var(--page); }
 
 h1, h2, p, ul { margin: 0; }
