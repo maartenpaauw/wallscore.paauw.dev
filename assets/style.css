@@ -41,9 +41,18 @@ body {
   body::before {
     content: "";
     position: fixed;
-    inset: 0 0 auto;
+    inset: -100px 0 auto;
     z-index: 9;
-    height: 6px;
+    height: 100px;
+    background: var(--blue);
+    pointer-events: none;
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
     background: var(--blue);
     pointer-events: none;
   }
